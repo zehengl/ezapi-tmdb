@@ -1,2 +1,2 @@
-seleniumbase==4.60.4
-python-dotenv==1.2.4
+seleniumbase==4.60.5
+python-dotenv==1.2.5
